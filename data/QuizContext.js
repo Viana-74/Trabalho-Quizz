@@ -5,6 +5,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import perguntasArte from './arte';
 import perguntasHistoria from './historia';
 import perguntasInformatica from './informatica';
+import perguntasRevisaoAv2 from './revisaoAv2';
 import categoriasPadrao from './categorias';
 import { CHAVE_ARMAZENAMENTO } from './configuracao';
 import { normalizarNomeCategoria, perguntasPorCategoria } from './perguntasEfetivas';
@@ -15,6 +16,7 @@ const bancosPadrao = {
   arte: perguntasArte,
   historia: perguntasHistoria,
   informatica: perguntasInformatica,
+  'revisao-av2': perguntasRevisaoAv2,
 };
 
 const estadoInicial = {

@@ -17,7 +17,7 @@ import useAtalhosTeclado, { normalizarTecla } from '../utils/teclado';
 import alerta from '../utils/alerta';
 import { aoPassarMouse } from '../utils/modoEntrada';
 
-const simbolos = { arte: 'AR', historia: 'HI', informatica: 'TI' };
+const simbolos = { arte: 'AR', historia: 'HI', informatica: 'TI', 'revisao-av2': 'AV' };
 
 export default function Temas({ navigation }) {
   const { categorias, obterPerguntas } = useQuizData();
