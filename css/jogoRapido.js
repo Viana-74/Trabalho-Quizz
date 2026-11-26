@@ -1,0 +1,140 @@
+import { StyleSheet } from 'react-native';
+import cores from './cores';
+import { fontes, raio, sombraDura } from './fontes';
+
+export default StyleSheet.create({
+  lista: {
+    gap: 12,
+    marginTop: 2,
+  },
+  cartao: {
+    minHeight: 150,
+    backgroundColor: cores.papel,
+    borderWidth: 3,
+    borderBottomWidth: 8,
+    borderColor: cores.tinta,
+    borderRadius: raio.medio,
+    padding: 16,
+    justifyContent: 'space-between',
+    ...sombraDura(cores.sombra, 5),
+  },
+  cartaoSelecionado: {
+    backgroundColor: cores.ceuClaro,
+    borderColor: cores.sol,
+    ...sombraDura(cores.vermelho, 5),
+  },
+  cartaoTopo: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+  },
+  numero: {
+    ...fontes.pixel,
+    color: cores.fundo,
+    backgroundColor: cores.sol,
+    fontSize: 12,
+    paddingHorizontal: 9,
+    paddingVertical: 8,
+  },
+  indicador: {
+    ...fontes.pixel,
+    color: cores.suave,
+    fontSize: 7,
+    flex: 1,
+  },
+  seta: {
+    ...fontes.pixel,
+    color: cores.sol,
+    fontSize: 24,
+  },
+  tituloOpcao: {
+    ...fontes.pixel,
+    color: cores.tinta,
+    fontSize: 15,
+    lineHeight: 24,
+    marginTop: 12,
+    textShadowColor: cores.vermelho,
+    textShadowOffset: {
+      width: 2,
+      height: 2,
+    },
+    textShadowRadius: 0,
+  },
+  descricao: {
+    color: cores.suave,
+    fontSize: 14,
+    lineHeight: 21,
+    marginTop: 6,
+    maxWidth: 620,
+  },
+  cartaoRodape: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    borderTopWidth: 2,
+    borderTopColor: cores.linha,
+    marginTop: 12,
+    paddingTop: 10,
+  },
+  acaoTexto: {
+    ...fontes.pixel,
+    color: cores.sol,
+    fontSize: 7,
+    lineHeight: 12,
+  },
+  acaoSeta: {
+    color: cores.sol,
+    fontSize: 16,
+    fontWeight: '900',
+  },
+  disponibilidade: {
+    backgroundColor: cores.papel,
+    borderWidth: 2,
+    borderColor: cores.linha,
+    borderRadius: raio.medio,
+    padding: 14,
+    marginTop: 14,
+  },
+  disponibilidadeTitulo: {
+    ...fontes.pixel,
+    color: cores.sol,
+    fontSize: 8,
+    lineHeight: 14,
+  },
+  estatisticas: {
+    flexDirection: 'row',
+    gap: 10,
+    marginTop: 10,
+  },
+  estatistica: {
+    flex: 1,
+    minWidth: 0,
+  },
+  valor: {
+    ...fontes.pixel,
+    color: cores.tinta,
+    fontSize: 22,
+    lineHeight: 32,
+  },
+  rotulo: {
+    ...fontes.pixel,
+    color: cores.suave,
+    fontSize: 6,
+    lineHeight: 11,
+    marginTop: 4,
+  },
+  notaDisponibilidade: {
+    color: cores.suave,
+    fontSize: 11,
+    lineHeight: 16,
+    marginTop: 12,
+  },
+  dicaTeclado: {
+    ...fontes.pixel,
+    color: cores.suave,
+    fontSize: 7,
+    lineHeight: 13,
+    textAlign: 'center',
+    marginTop: 14,
+  },
+});

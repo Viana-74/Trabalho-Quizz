@@ -1,0 +1,17 @@
+DEPENDÊNCIAS DO QUIZ RETRÔ
+
+As bibliotecas necessárias já estão declaradas em package.json e package-lock.json.
+Na primeira instalação, dentro da pasta do projeto, execute:
+
+  npm install
+
+Para iniciar o aplicativo:
+
+  npx expo start
+
+Para abrir no navegador:
+
+  npx expo start --web
+
+O armazenamento local das categorias e perguntas criadas pelo usuário usa
+@react-native-async-storage/async-storage (compatível com Expo SDK 58).
